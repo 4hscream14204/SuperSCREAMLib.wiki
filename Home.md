@@ -4,3 +4,5 @@
 Welcome to the SuperSCREAMLib wiki!
 
 Here you can find what you need to know about our FTCLib-based library.
+
+Please look at the project readme.md for installation instructions.
