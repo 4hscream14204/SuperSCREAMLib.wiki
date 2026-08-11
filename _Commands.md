@@ -1,0 +1,1 @@
+Here you can find documentation for different types of Commands.
