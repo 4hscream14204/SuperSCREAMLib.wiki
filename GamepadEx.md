@@ -22,7 +22,7 @@ In this case, `new ToggleAlliance()` is a command. We schedule it using the Comm
 
 ## Reading the Gamepad
 
-To read the button states from GamepadEx, add `<YourGamepadExObject>.readButtons()` to your loop method.
+To read the button states from GamepadEx, add `<Your GamepadEx Object Here>.readButtons()` to your loop method.
 
 ## Gamepad Buttons
 
