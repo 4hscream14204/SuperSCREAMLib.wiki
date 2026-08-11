@@ -1,6 +1,5 @@
 
-<img width="538" height="537" alt="SuperScreamlibLogo" src="https://github.com/user-attachments/assets/46392add-0aa1-4175-ac3d-1b8c4b8b8202" />
-
+<img width="429" height="227" alt="SuperScreamlibLogo" src="https://github.com/user-attachments/assets/9d71cdec-d06d-4a8c-9e1a-004bfd933007" />
 
 Welcome to the SuperSCREAMLib wiki!
 
