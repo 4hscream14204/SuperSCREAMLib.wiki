@@ -12,7 +12,7 @@ This will allow the GamepadEx object to read the button values from gamepad1.
 
 ## Using with Commands
 
-To use a button with a command, it will look something like this:
+To use a button with a command, we will add something into our init() method in our OpMode. It will look something like this:
 ```
 gamepad.getGamepadButton(GamepadKeys.Button.START)
      .whenPressed(()->CommandScheduler.getInstance().schedule(new ToggleAlliance()));
