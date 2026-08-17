@@ -15,10 +15,18 @@ This will allow the GamepadEx object to read the button values from gamepad1.
 To use a button with a command, it will look something like this:
 ```
 gamepad.getGamepadButton(GamepadKeys.Button.START)
-                        .whenPressed(()->CommandScheduler.getInstance().schedule(new ToggleAlliance()));
+     .whenPressed(()->CommandScheduler.getInstance().schedule(new ToggleAlliance()));
 ```
 
 In this case, `new ToggleAlliance()` is a command. We schedule it using the CommandScheduler and tie it to the start button.
+
+Another example:
+```
+gamepad.getGamepadButton(GamepadKeys.Button.START)
+     .whenPressed(()->CommandScheduler.getInstance().schedule(new InstantCommand(()->slides.goToPosition(14204)));
+```
+
+In this case, `new InstantCommand(()->slides.goToPosition(14204))` is not a specific command group, so we create a new InstantCommand with the method we want to run inside.
 
 ## Reading the Gamepad
 
