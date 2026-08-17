@@ -1,4 +1,6 @@
 # What Should I Have in My OpMode?
+
+## CommandScheduler
 If you are using any commands at all, you need one important line of code in your loop method.
 
 `CommandScheduler.getInstance().run;`
